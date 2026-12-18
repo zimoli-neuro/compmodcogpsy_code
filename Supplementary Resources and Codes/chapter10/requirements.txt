@@ -1,0 +1,7 @@
+torch
+torchvision
+datasets
+pillow
+torchviz
+thop
+scikit-learn
